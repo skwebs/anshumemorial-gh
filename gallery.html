@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Photo Gallery | Anshu Memorial Academy — Vaishali, Bihar</title>
+  <meta name="description" content="Photo gallery of Anshu Memorial Academy — events, Annual Day, Independence Day, sports, classrooms and campus life at Rajapakar, Vaishali, Bihar.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Nunito:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    .fade-in{opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .6s ease}.fade-in.visible{opacity:1;transform:none}
+    .wa-float{position:fixed;bottom:76px;right:24px;z-index:800;width:52px;height:52px;border-radius:50%;background:#25d366;color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.5rem;box-shadow:0 4px 20px rgba(37,211,102,.4);transition:var(--transition);text-decoration:none}.wa-float:hover{transform:scale(1.1)}
+    .gallery-filter{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:36px}
+    .filter-btn{padding:8px 20px;border-radius:30px;font-family:'Nunito',sans-serif;font-weight:700;font-size:.85rem;cursor:pointer;border:2px solid var(--border);background:var(--white);color:var(--text-dark);transition:var(--transition)}
+    .filter-btn.active,.filter-btn:hover{background:var(--navy);color:#fff;border-color:var(--navy)}
+    .gallery-masonry{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px}
+    .g-card{border-radius:var(--radius);overflow:hidden;position:relative;cursor:pointer;transition:transform .3s ease,box-shadow .3s ease}
+    .g-card:hover{transform:scale(1.02);box-shadow:var(--shadow-lg)}
+    .g-ph{width:100%;aspect-ratio:4/3;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px}
+    .g-ph .ic{font-size:3rem}.g-ph .lb{font-size:.85rem;font-weight:600;color:rgba(255,255,255,.8);text-align:center;padding:0 16px}
+    .g-tag{position:absolute;top:12px;left:12px;background:rgba(15,34,81,.85);color:var(--gold);font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:20px}
+    .lightbox{position:fixed;inset:0;z-index:9999;background:rgba(7,15,38,.96);display:none;align-items:center;justify-content:center;padding:20px}
+    .lightbox.open{display:flex}
+    .lb-inner{max-width:700px;width:100%;text-align:center}
+    .lb-close{position:absolute;top:20px;right:20px;background:rgba(255,255,255,.1);border:none;color:#fff;width:40px;height:40px;border-radius:50%;font-size:1.1rem;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:var(--transition)}
+    .lb-close:hover{background:var(--gold);color:var(--navy)}
+    .lb-ph{width:100%;height:400px;border-radius:var(--radius);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;margin-bottom:14px}
+    .lb-ph .ic{font-size:5rem}.lb-ph .title{color:#fff;font-family:'Playfair Display',serif;font-size:1.3rem}
+    .lb-cap{color:rgba(255,255,255,.7);font-size:.9rem}
+  </style>
+</head>
+<body>
+  <div class="topbar"><div class="container"><div class="topbar-inner">
+    <div class="topbar-left"><a href="tel:9128289100"><i class="fas fa-phone-alt"></i> 9128289100</a><a href="mailto:contact@anshumemorial.in"><i class="fas fa-envelope"></i> contact@anshumemorial.in</a></div>
+    <div class="topbar-right"><a href="https://api.whatsapp.com/send?phone=919973757920" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> WhatsApp Us</a></div>
+  </div></div></div>
+  <nav class="navbar"><div class="container"><div class="navbar-inner">
+    <a href="index.html" class="navbar-brand"><div class="brand-logo">AMA</div><div class="brand-text"><div class="name">Anshu Memorial Academy</div><div class="tagline">CBSE Pattern · English Medium · Play to Class 8</div></div></a>
+    <ul class="nav-links"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="academics.html">Academics</a></li><li><a href="admissions.html">Admissions</a></li><li><a href="gallery.html" class="active">Gallery</a></li><li><a href="contact.html">Contact</a></li></ul>
+    <a href="admissions.html" class="btn btn-primary nav-cta"><i class="fas fa-user-plus"></i> Apply Now</a>
+    <button class="hamburger"><span></span><span></span><span></span></button>
+  </div></div></nav>
+  <nav class="mobile-nav"><a href="index.html">Home</a><a href="about.html">About</a><a href="academics.html">Academics</a><a href="admissions.html">Admissions</a><a href="gallery.html" class="active">Gallery</a><a href="contact.html">Contact</a><a href="admissions.html" class="btn btn-primary">Apply Now</a></nav>
+
+  <section class="page-hero"><div class="container"><div class="page-hero-content">
+    <div class="breadcrumb"><a href="index.html">Home</a><i class="fas fa-chevron-right"></i><span class="current">Gallery</span></div>
+    <h1>Our Gallery</h1>
+    <p>Moments of learning, celebration and growth at Anshu Memorial Academy.</p>
+  </div></div></section>
+
+  <section class="section"><div class="container">
+    <div class="gallery-filter">
+      <button class="filter-btn active" data-filter="all">All Photos</button>
+      <button class="filter-btn" data-filter="events">Events &amp; Celebrations</button>
+      <button class="filter-btn" data-filter="classroom">Classroom &amp; Learning</button>
+      <button class="filter-btn" data-filter="sports">Sports &amp; Activity</button>
+      <button class="filter-btn" data-filter="campus">Campus &amp; Facilities</button>
+    </div>
+
+    <div class="gallery-masonry" id="galleryGrid">
+      <div class="g-card fade-in" data-cat="events" onclick="openLb('Annual Day Celebration 2024','events')">
+        <div class="g-ph" style="background:linear-gradient(135deg,#1a3a7a,#0f2251);"><div class="ic">🎭</div><div class="lb">Annual Day Celebration 2024<br><small style="opacity:.6">Cultural programs &amp; prize distribution</small></div></div>
+        <div class="g-tag">Events</div>
+      </div>
+      <div class="g-card fade-in" data-cat="campus" onclick="openLb('School Building &amp; Campus','campus')">
+        <div class="g-ph" style="background:linear-gradient(135deg,#2d5016,#4a7c22);"><div class="ic">🏫</div><div class="lb">School Campus — Bhatha Chowk, Rajapakar</div></div>
+        <div class="g-tag">Campus</div>
+      </div>
+      <div class="g-card fade-in" data-cat="events" onclick="openLb('Independence Day — 15th August 2024','events')">
+        <div class="g-ph" style="background:linear-gradient(135deg,#c0392b,#e74c3c);"><div class="ic">🇮🇳</div><div class="lb">Independence Day — 15 August 2024<br><small style="opacity:.6">Flag hoisting, parade &amp; patriotic songs</small></div></div>
+        <div class="g-tag">Events</div>
+      </div>
+      <div class="g-card fade-in" data-cat="classroom" onclick="openLb('Primary Class in Session','classroom')">
+        <div class="g-ph" style="background:linear-gradient(135deg,#0f2251,#1a5276);"><div class="ic">📚</div><div class="lb">Primary Class in Session</div></div>
+        <div class="g-tag">Classroom</div>
+      </div>
+      <div class="g-card fade-in" data-cat="sports" onclick="openLb('Sports Day 2024','sports')">
+        <div class="g-ph" style="background:linear-gradient(135deg,#7d3c98,#9b59b6);"><div class="ic">🏆</div><div class="lb">Sports Day 2024<br><small style="opacity:.6">Running, kabaddi &amp; field events</small></div></div>
+        <div class="g-tag">Sports</div>
+      </div>
+      <div class="g-card fade-in" data-cat="events" onclick="openLb('Republic Day — 26 January 2024','events')">
+        <div class="g-ph" style="background:linear-gradient(135deg,#1a5276,#2980b9);"><div class="ic">🎤</div><div class="lb">Republic Day — 26 January 2024</div></div>
+        <div class="g-tag">Events</div>
+      </div>
+      <div class="g-card fade-in" data-cat="classroom" onclick="openLb('Science Activity Class','classroom')">
+        <div class="g-ph" style="background:linear-gradient(135deg,#0e6655,#1abc9c);"><div class="ic">🔬</div><div class="lb">Science Activity — Hands-on Learning</div></div>
+        <div class="g-tag">Classroom</div>
+      </div>
+      <div class="g-card fade-in" data-cat="sports" onclick="openLb('Cricket Tournament','sports')">
+        <div class="g-ph" style="background:linear-gradient(135deg,#784212,#d35400);"><div class="ic">🏏</div><div class="lb">Inter-class Cricket Tournament</div></div>
+        <div class="g-tag">Sports</div>
+      </div>
+      <div class="g-card fade-in" data-cat="events" onclick="openLb('Prize Distribution Ceremony','events')">
+        <div class="g-ph" style="background:linear-gradient(135deg,#7e5109,#f39c12);"><div class="ic">🥇</div><div class="lb">Annual Prize Distribution Ceremony</div></div>
+        <div class="g-tag">Events</div>
+      </div>
+      <div class="g-card fade-in" data-cat="campus" onclick="openLb('School Playground','campus')">
+        <div class="g-ph" style="background:linear-gradient(135deg,#145a32,#27ae60);"><div class="ic">⚽</div><div class="lb">School Playground &amp; Sports Ground</div></div>
+        <div class="g-tag">Campus</div>
+      </div>
+      <div class="g-card fade-in" data-cat="classroom" onclick="openLb('Art &amp; Craft Activity','classroom')">
+        <div class="g-ph" style="background:linear-gradient(135deg,#512e5f,#8e44ad);"><div class="ic">🎨</div><div class="lb">Art &amp; Craft Period — Creative Expression</div></div>
+        <div class="g-tag">Classroom</div>
+      </div>
+      <div class="g-card fade-in" data-cat="events" onclick="openLb('Teachers Day Celebration','events')">
+        <div class="g-ph" style="background:linear-gradient(135deg,#0b3d91,#154360);"><div class="ic">👩‍🏫</div><div class="lb">Teachers Day Celebration — 5 September</div></div>
+        <div class="g-tag">Events</div>
+      </div>
+      <div class="g-card fade-in" data-cat="events" onclick="openLb('Children\'s Day Celebration','events')">
+        <div class="g-ph" style="background:linear-gradient(135deg,#117a65,#148f77);"><div class="ic">🎉</div><div class="lb">Children's Day — 14 November</div></div>
+        <div class="g-tag">Events</div>
+      </div>
+      <div class="g-card fade-in" data-cat="classroom" onclick="openLb('Morning Assembly','classroom')">
+        <div class="g-ph" style="background:linear-gradient(135deg,#1a237e,#283593);"><div class="ic">🕗</div><div class="lb">Morning Assembly — Prayers &amp; Pledge</div></div>
+        <div class="g-tag">Classroom</div>
+      </div>
+      <div class="g-card fade-in" data-cat="sports" onclick="openLb('Yoga &amp; PT Session','sports')">
+        <div class="g-ph" style="background:linear-gradient(135deg,#1b5e20,#388e3c);"><div class="ic">🧘</div><div class="lb">Yoga &amp; Physical Training Sessions</div></div>
+        <div class="g-tag">Sports</div>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:36px;padding:24px;background:var(--off-white);border-radius:var(--radius);border:1px dashed var(--border);">
+      <i class="fas fa-images" style="font-size:2rem;color:var(--text-light);margin-bottom:10px;display:block;"></i>
+      <p style="color:var(--text-light);font-size:.9rem;margin-bottom:4px;"><strong>Want to see more?</strong></p>
+      <p style="color:var(--text-light);font-size:.85rem;margin:0;">More photos from recent events will be added soon. Follow us or contact us for updates.</p>
+    </div>
+  </div></section>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" onclick="closeLbBg(event)">
+    <button class="lb-close" onclick="closeLb()"><i class="fas fa-times"></i></button>
+    <div class="lb-inner">
+      <div class="lb-ph" id="lbPh" style="background:linear-gradient(135deg,#0f2251,#1a3a7a);">
+        <div class="ic" id="lbIc">🏫</div>
+        <div class="title" id="lbTitle">School Photo</div>
+      </div>
+      <div class="lb-cap" id="lbCap">Anshu Memorial Academy</div>
+    </div>
+  </div>
+
+  <section class="section bg-navy" style="padding:60px 0;"><div class="container text-center">
+    <h2 class="text-white" style="margin-bottom:12px;">Your Child's Story Begins Here</h2>
+    <p style="color:rgba(255,255,255,0.7);max-width:500px;margin:0 auto 28px;">Enroll for 2025–26 and let your child create their own wonderful memories at AMA!</p>
+    <a href="admissions.html" class="btn btn-primary"><i class="fas fa-user-plus"></i> Apply for Admission</a>
+  </div></section>
+
+  <footer><div class="container"><div class="footer-main">
+    <div class="footer-brand"><div class="brand-logo" style="width:50px;height:50px;background:rgba(230,168,23,0.15);color:var(--gold);font-family:'Playfair Display',serif;font-weight:900;font-size:1.1rem;border-radius:10px;display:flex;align-items:center;justify-content:center;">AMA</div><div style="margin-top:14px;"><div style="font-family:'Playfair Display',serif;font-size:1rem;font-weight:700;color:#fff;margin-bottom:6px;">Anshu Memorial Academy</div><p style="font-size:.85rem;">CBSE Pattern English Medium School. AnitaBindeshwar Foundation, Vaishali, Bihar.</p></div><div style="margin:6px 0 10px;font-size:.82rem;color:rgba(255,255,255,.6);"><i class="far fa-clock" style="color:var(--gold);margin-right:6px;"></i>Mon–Sat: 8:00 AM – 2:00 PM</div><div class="social-links"><a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a><a href="https://api.whatsapp.com/send?phone=919973757920" class="social-link"><i class="fab fa-whatsapp"></i></a><a href="mailto:contact@anshumemorial.in" class="social-link"><i class="fas fa-envelope"></i></a></div></div>
+    <div class="footer-col"><h5>Quick Links</h5><ul class="footer-links"><li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li><li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li><li><a href="academics.html"><i class="fas fa-chevron-right"></i> Academics</a></li><li><a href="admissions.html"><i class="fas fa-chevron-right"></i> Admissions</a></li><li><a href="gallery.html"><i class="fas fa-chevron-right"></i> Gallery</a></li><li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li></ul></div>
+    <div class="footer-col"><h5>Classes</h5><ul class="footer-links"><li><a href="academics.html"><i class="fas fa-chevron-right"></i> Play Group &amp; Nursery</a></li><li><a href="academics.html"><i class="fas fa-chevron-right"></i> LKG &amp; UKG</a></li><li><a href="academics.html"><i class="fas fa-chevron-right"></i> Class 1–5</a></li><li><a href="academics.html"><i class="fas fa-chevron-right"></i> Class 6–8</a></li></ul></div>
+    <div class="footer-col"><h5>Contact Info</h5><div class="footer-contact-item"><i class="fas fa-map-marker-alt"></i><span>Bhatha Dasi, Rajapakar, Vaishali, Bihar – 844124</span></div><div class="footer-contact-item"><i class="fas fa-phone-alt"></i><a href="tel:9128289100">+91 9128289100</a></div><div class="footer-contact-item"><i class="fas fa-envelope"></i><a href="mailto:contact@anshumemorial.in">contact@anshumemorial.in</a></div></div>
+  </div><div class="footer-bottom"><span>© 2025 Anshu Memorial Academy. All Rights Reserved. | AnitaBindeshwar Foundation</span><div class="footer-bottom-links"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms</a><a href="disclaimer.html">Disclaimer</a></div></div></div></footer>
+
+  <a href="https://api.whatsapp.com/send?phone=919973757920" target="_blank" rel="noopener" class="wa-float" title="Chat on WhatsApp"><i class="fab fa-whatsapp"></i></a>
+  <button class="scroll-top"><i class="fas fa-arrow-up"></i></button>
+  <script src="assets/js/main.js"></script>
+  <script>
+    const em={events:'🎭',classroom:'📚',sports:'🏆',campus:'🏫'};
+    const bg={events:'linear-gradient(135deg,#1a3a7a,#0f2251)',classroom:'linear-gradient(135deg,#0e6655,#1abc9c)',sports:'linear-gradient(135deg,#7d3c98,#9b59b6)',campus:'linear-gradient(135deg,#145a32,#27ae60)'};
+    function openLb(t,c){document.getElementById('lbTitle').textContent=t;document.getElementById('lbIc').textContent=em[c]||'🏫';document.getElementById('lbPh').style.background=bg[c]||bg.campus;document.getElementById('lbCap').textContent='Anshu Memorial Academy — '+t;document.getElementById('lightbox').classList.add('open');document.body.style.overflow='hidden';}
+    function closeLb(){document.getElementById('lightbox').classList.remove('open');document.body.style.overflow='';}
+    function closeLbBg(e){if(e.target===document.getElementById('lightbox'))closeLb();}
+    document.addEventListener('keydown',e=>{if(e.key==='Escape')closeLb();});
+    document.querySelectorAll('.filter-btn').forEach(b=>{b.addEventListener('click',()=>{document.querySelectorAll('.filter-btn').forEach(x=>x.classList.remove('active'));b.classList.add('active');const f=b.dataset.filter;document.querySelectorAll('.g-card').forEach(c=>{c.style.display=(f==='all'||c.dataset.cat===f)?'':'none';});});});
+  </script>
+</body>
+</html>
